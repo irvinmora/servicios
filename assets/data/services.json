@@ -1,0 +1,58 @@
+{
+  "tecnologia": [
+    {
+      "icon": "code-2",
+      "title": "Desarrollo Web",
+      "description": "Sitios corporativos, landing pages y tiendas online responsivos y optimizados para SEO."
+    },
+    {
+      "icon": "camera",
+      "title": "Instalación de Cámaras",
+      "description": "Sistemas de seguridad de última generación para hogar y empresa. Instalación profesional y soporte continuo."
+    },
+    {
+      "icon": "smartphone",
+      "title": "Aplicaciones Móviles",
+      "description": "Desarrollo de apps nativas e híbridas para iOS y Android con las últimas tecnologías."
+    },
+    {
+      "icon": "cloud",
+      "title": "Soluciones Cloud",
+      "description": "Infraestructura en la nube, migración y optimización de servicios para tu negocio."
+    }
+  ],
+  "academia": [
+    {
+      "icon": "bar-chart-3",
+      "title": "Investigación Universitaria",
+      "description": "Apoyo integral en proyectos de investigación, desde la metodología hasta el análisis de datos."
+    },
+    {
+      "icon": "file-text",
+      "title": "Redacción de Tesis",
+      "description": "Asesoría y redacción de tesis de grado y posgrado, asegurando el cumplimiento de normas académicas."
+    },
+    {
+      "icon": "newspaper",
+      "title": "Artículos Científicos",
+      "description": "Redacción, corrección y preparación de artículos para publicación en revistas indexadas."
+    },
+    {
+      "icon": "book-open",
+      "title": "Tareas y Proyectos Escolares",
+      "description": "Apoyo para estudiantes en la realización de tareas y proyectos de diversas materias."
+    },
+    {
+      "icon": "graduation-cap",
+      "title": "Asesoría Académica",
+      "description": "Orientación personalizada para estudiantes en metodología de investigación y desarrollo de proyectos."
+    }
+  ],
+  "consultoria": [
+    {
+      "icon": "zap",
+      "title": "Consultoría Tech",
+      "description": "Asesoría especializada en tecnología"
+    }
+  ]
+}

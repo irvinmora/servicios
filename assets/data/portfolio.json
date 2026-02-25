@@ -1,0 +1,52 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-commerce Fashion",
+      "description": "Tienda online responsiva con carrito de compras",
+      "category": "web",
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=300&fit=crop",
+      "date": "2025-10-15"
+    },
+      {
+    "id": 2,
+    "title": "Landing Page IAM",
+    "description": "Sitio corporativo para servicios académicos",
+    "category": "web",
+    "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=500&h=300&fit=crop",
+    "date": "2025-09-20"
+  },
+    {
+      "id": 3,
+      "title": "Tesis Ingeniería Civil",
+      "description": "Análisis estructural de puentes",
+      "category": "academico",
+      "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=500&h=300&fit=crop",
+      "date": "2025-08-10"
+    },
+    {
+      "id": 4,
+      "title": "Artículo Científico",
+      "description": "Inteligencia artificial en educación",
+      "category": "academico",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=300&fit=crop",
+      "date": "2025-07-05"
+    },
+    {
+      "id": 5,
+      "title": "Oficinas Centrales",
+      "description": "Instalación de 12 cámaras IP",
+      "category": "camaras",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=300&fit=crop",
+      "date": "2025-06-18"
+    },
+    {
+      "id": 6,
+      "title": "Web Corporativa",
+      "description": "Empresa de logística internacional",
+      "category": "web",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=300&fit=crop",
+      "date": "2025-04-30"
+    }
+  ]
+}
